@@ -1,0 +1,5 @@
+{
+  "name": "DemandPulse AI",
+  "description": "An advanced demand prediction and sales forecasting dashboard powered by Gemini AI, featuring time-series analysis, seasonality detection, and inventory optimization insights.",
+  "requestFramePermissions": []
+}
